@@ -1,6 +1,6 @@
 ## Hi there 👋, I'm Rohan Sharma
 
-### 🚀 AI-Driven Frontend Engineer | React | Angular | LLM Integration
+### 🚀 AI-Driven Full Stack Engineer | React | Angular | Node.js |  LLM Integration
 
 I'm a passionate **Frontend Developer** from India who loves crafting intuitive, scalable, and high-performance web applications.  
 I combine modern frontend technologies with **AI-powered solutions** to build smarter and more dynamic user experiences.
