@@ -2,19 +2,19 @@
 
 ### 🚀 AI-Driven Full Stack Engineer | React | Angular | Node.js |  LLM Integration
 
-I'm a passionate **Frontend Developer** from India who loves crafting intuitive, scalable, and high-performance web applications.  
+I'm a passionate **Full Stack Developer** from India who loves crafting intuitive, scalable, and high-performance web applications.  
 I combine modern frontend technologies with **AI-powered solutions** to build smarter and more dynamic user experiences.
 
 ---
 
 ### 🔭 I’m currently working on
-- Exploring **new frontend challenges** and improving my **problem-solving skills** through **Data Structures & Algorithms (DSA)**.
+- Exploring **new Full Stack challenges** and improving my **problem-solving skills** through **Data Structures & Algorithms (DSA)**.
 
 ### 🌱 I’m currently learning
 - **Advanced Frontend System Design**, **DSA in Java**, and **High-Performance Web Architecture**
 
 ### 💬 Ask me about
-- React.js, Angular, LLM Integration, Frontend Architecture, and Performance Optimization
+- React.js, Angular, Node.js, LLM Integration, Frontend Architecture, and Performance Optimization
 
 ### 📫 How to reach me
 - **Email:** rohangsharma12345@gmail.com  
